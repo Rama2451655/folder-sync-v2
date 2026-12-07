@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.FolderSync" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/brand_accent</item>
+    </style>
+</resources>
